@@ -1,5 +1,5 @@
 ### Ethereum Mainnet
-External contracts
+**External contracts**  
 | Name | Address |
 | ---- | ---- |
 | openSeaProxyRegistry | [0xa5409ec958c83c3f309868babaca7c86dcb077c1](https://etherscan.io/address/0xa5409ec958c83c3f309868babaca7c86dcb077c1) |
@@ -16,7 +16,7 @@ External contracts
 | uniV2Router | [0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D](https://etherscan.io/address/0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D) |
 | uniV2Pair | [0xDf21bb85a5BFb606bfCa4562aA8CEA2017622415](https://etherscan.io/address/0xDf21bb85a5BFb606bfCa4562aA8CEA2017622415) |
 
-WOWS contracts
+**WOWS contracts**  
 | Name | Address |
 | ---- | ---- |
 | addressRegistry | [0xfEf1F573121B4418012d144534506Ad35EF4B81A](https://etherscan.io/address/0xfEf1F573121B4418012d144534506Ad35EF4B81A) |
@@ -41,7 +41,7 @@ WOWS contracts
 | polygonRootTunnelProxy | [0xDD423A34D9489454e108d6006336A687A38Ac1A0](https://etherscan.io/address/0xDD423A34D9489454e108d6006336A687A38Ac1A0) |
 
 ### Polygon Mainnet
-External contracts  
+**External contracts**  
 | Name | Address |
 | ---- | ---- |
 | uniDaiWeth | [0x4A35582a710E1F4b2030A3F826DA20BfB6703C09](https://polygonscan.com/address/0x4A35582a710E1F4b2030A3F826DA20BfB6703C09) |
@@ -60,7 +60,7 @@ External contracts
 | token | [0x9661c0614A80319c8Be0FF360079902350aD547D](https://polygonscan.com/address/0x9661c0614A80319c8Be0FF360079902350aD547D) |
 | uniV2PairNative | [0xcA9b956Bd132425C0630db3B8C4520EB1d78EBc7](https://polygonscan.com/address/0xcA9b956Bd132425C0630db3B8C4520EB1d78EBc7) |  
 
-WOWS contracts  
+**WOWS contracts**   
 | Name | Address |
 | ---- | ---- |
 | addressRegistry | [0xfEf1F573121B4418012d144534506Ad35EF4B81A](https://polygonscan.com/address/0xfEf1F573121B4418012d144534506Ad35EF4B81A) |

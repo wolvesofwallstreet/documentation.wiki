@@ -1,2 +1,2 @@
 [Home](/wolvesofwallstreet/documentation/wiki)  
-Deployment Addresses  
+[Deployment addresses](/wolvesofwallstreet/documentation/wiki/Deployment-Addresses)
